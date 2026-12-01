@@ -1,5 +1,7 @@
 <div align="center">
 
+![Ivan's Github!](images/ivans-github.jpg)
+
 [![Ivan's LinkedIn](https://img.shields.io/badge/Ivan-Github-black?style=for-the-badge)](https://github.com/yanevskiv)
 [![Ivan's LinkedIn](https://img.shields.io/badge/Ivan-Website-brown?style=for-the-badge)](https://yanevskiv.com/)
 [![Ivan's LinkedIn](https://img.shields.io/badge/Ivan-LinkedIn-blue?style=for-the-badge)](https://www.linkedin.com/in/yanevskiv)
@@ -16,7 +18,10 @@ You can contact me on Linkedin: [in/yanevskiv](https://www.linkedin.com/in/yanev
 
 ## Some projects
 
-- [fdtd-cuda](https://github.com/yanevskiv/fdtd-cuda) — 2D electromagnetic wave simulation with CUDA and OpenMP
-- [fdtd-openmp](https://github.com/yanevskiv/fdtd-openmp) — 1D electromagnetic wave simulation with OpenMP
-- [ivcc](https://github.com/yanevskiv/ivcc) — C99 compiler toolchain for x86-64 Linux
-- [ivss](https://github.com/yanevskiv/ivss) — assembler, linker and emulator for a 32-bit CPU
+<div align="center">
+  <a href="https://github.com/yanevskiv/fdtd-cuda"><picture><source media="(prefers-color-scheme: dark)" srcset="images/fdtd-cuda-dark.svg"><img src="images/fdtd-cuda-light.svg" width="350" alt="fdtd-cuda — 2D electromagnetic wave simulation with CUDA and OpenMP"></picture></a>
+  <a href="https://github.com/yanevskiv/fdtd-openmp"><picture><source media="(prefers-color-scheme: dark)" srcset="images/fdtd-openmp-dark.svg"><img src="images/fdtd-openmp-light.svg" width="350" alt="fdtd-openmp — 1D electromagnetic wave simulation with OpenMP"></picture></a>
+  <br>
+  <a href="https://github.com/yanevskiv/ivcc"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ivcc-dark.svg"><img src="images/ivcc-light.svg" width="350" alt="ivcc — C99 compiler toolchain for x86-64 Linux"></picture></a>
+  <a href="https://github.com/yanevskiv/ivss"><picture><source media="(prefers-color-scheme: dark)" srcset="images/ivss-dark.svg"><img src="images/ivss-light.svg" width="350" alt="ivss — assembler, linker and emulator for a 32-bit CPU"></picture></a>
+</div>
